@@ -13,7 +13,6 @@ const JWT_SECRET = process.env.JWT_SECRET;
 const userDB = [];
 const otpDB = {};
 
-// ================= REGISTER =================
 app.post('/register', async (req, res) => {
     const { email, password, role } = req.body;
 
@@ -43,7 +42,6 @@ app.post('/register', async (req, res) => {
     });
 });
 
-// ================= LOGIN =================
 app.post('/login', async (req, res) => {
     const { email, password } = req.body;
 
@@ -63,7 +61,6 @@ app.post('/login', async (req, res) => {
     });
 });
 
-// ================= SEND OTP =================
 app.post('/send-otp', async (req, res) => {
     const { sub } = req.body;
 
